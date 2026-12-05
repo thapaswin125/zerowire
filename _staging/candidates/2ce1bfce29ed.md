@@ -1,0 +1,19 @@
+---
+id: 2ce1bfce29ed
+candidate: true
+title: Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns
+date: 2026-12-05 13:34:22 +0000
+categories:
+- Daily Signal
+tags:
+- browser
+- security-news
+- advisory
+severity: info
+must_know: false
+sources:
+- name: The Hacker News
+  url: https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html
+---
+
+Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a
